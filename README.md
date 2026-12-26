@@ -53,7 +53,7 @@ Currently I'm working with **Python, Pandas, NumPy, and scikit-learn**, and expl
 
 ## 🏆 Hackathons &amp; Achievements
 
-- 🥇 **1st Prize, MLH Hacktoberfest X KCET Mini Hackathon** (Khalsa College of Engineering &amp; Technology, 2026): built [**Vichaar Sabha**](https://github.com/Singhmehak07/vichaar-sabha) with [Jahnavi](https://in.linkedin.com/in/jahnavi-2939b93a8) — multi-agent debate &amp; fact-checking judge to reduce AI sycophancy ([Post](https://lnkd.in/p/g57yqMfD))
+- 🥇 **1st Prize, MLH Hacktoberfest X KCET Mini Hackathon** (Khalsa College of Engineering &amp; Technology, 2026): built [**Vichaar Sabha**](https://github.com/Singhmehak07/vichaar-sabha) — multi-agent debate &amp; fact-checking judge to reduce AI sycophancy ([Post](https://lnkd.in/p/g57yqMfD))
 - 🥇 **Winner, Q-Nova Hackathon** (Dept. of Physics, GNDU, 2026): built **FocusGuard** in an 8-hour sprint
 - 🎯 **Top 50, HackShift** (IIIT-Delhi, 2026): selected for the offline round with **Apni Kheti**
 - ✅ **Smart India Hackathon 2026**: cleared the GNDU internal round (SIH26047, Patient Case-Taking Software)
