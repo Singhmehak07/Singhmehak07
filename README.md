@@ -41,6 +41,7 @@ Currently I'm working with **Python, Pandas, NumPy, and scikit-learn**, and expl
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| ⚖️ [**Vichaar Sabha**](https://github.com/Singhmehak07/vichaar-sabha) | Multi-agent debate &amp; fact-checking judge that stress-tests ideas instead of agreeing blindly | AI Agents · Fact-Checking |
 | 🔎 [**ReviewRadar**](https://github.com/Singhmehak07/ReviewRadar) | Turns large volumes of reviews into clear signals: sentiment, themes, and product insight | Python · NLP · React · TypeScript |
 | 🎬 [**UpNext**](https://github.com/Singhmehak07/UpNext-movie-recommender) | Content-based movie recommender using TF-IDF + cosine similarity ([Live app](https://nextwa.streamlit.app/)) | Python · Pandas · scikit-learn |
 | 🌾 [**Apni Kheti**](https://github.com/Singhmehak07/Apni-kheti) | Multilingual, voice-enabled rabi crop &amp; income planner for small farmers | Python · FastAPI · React · Voice AI |
@@ -52,6 +53,7 @@ Currently I'm working with **Python, Pandas, NumPy, and scikit-learn**, and expl
 
 ## 🏆 Hackathons &amp; Achievements
 
+- 🥇 **1st Prize, MLH Hacktoberfest X KCET Mini Hackathon** (Khalsa College of Engineering &amp; Technology, 2026): built [**Vichaar Sabha**](https://github.com/Singhmehak07/vichaar-sabha) with [Jahnavi](https://in.linkedin.com/in/jahnavi-2939b93a8) — multi-agent debate &amp; fact-checking judge to reduce AI sycophancy ([Post](https://lnkd.in/p/g57yqMfD))
 - 🥇 **Winner, Q-Nova Hackathon** (Dept. of Physics, GNDU, 2026): built **FocusGuard** in an 8-hour sprint
 - 🎯 **Top 50, HackShift** (IIIT-Delhi, 2026): selected for the offline round with **Apni Kheti**
 - ✅ **Smart India Hackathon 2026**: cleared the GNDU internal round (SIH26047, Patient Case-Taking Software)
